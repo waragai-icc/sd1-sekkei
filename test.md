@@ -33,4 +33,3 @@ flowchart LR
  B -->|いいえ| D[未確定と表示]  
 ```
 
-## aaa
